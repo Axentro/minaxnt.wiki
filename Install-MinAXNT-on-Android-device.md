@@ -14,13 +14,13 @@ The download link of the desktop wallet in on our website: https://axentro.io/
 2. Paste this command on cli and press **ENTER** => `pkg install proot-distro`
 3. Paste this command on cli and press **ENTER** => `proot-distro install alpine`
 4. Paste this command on cli and press **ENTER** => `proot-distro login alpine`
-5. Paste this command on cli and press **ENTER** => `wget https://github.com/Axentro/minaxnt/releases/download/v0.10.0/minaxnt_0.10.0_android_arm64.tar.gz`
-6. Paste this command on cli and press **ENTER** => `tar zxf minaxnt_0.10.0_android_arm64.tar.gz`
+5. Paste this command on cli and press **ENTER** => `wget https://github.com/Axentro/minaxnt/releases/download/v0.11.0/minaxnt_0.11.0_android_arm64.tar.gz`
+6. Paste this command on cli and press **ENTER** => `tar zxf minaxnt_0.11.0_android_arm64.tar.gz`
 7. Run **MinAXNT** with your own wallet address => `./minaxnt -a TTBjMjg1NWJmZTIwMTA3MDc3NTZkNjg1MTcxYjE1YmE5ZjU3N2EzODhkYWRiZWIy -p 2`
 
 ## Tips
 
 * Stop the miner: press **CTRL** on virtual keyboard and then **c**
 * Increse your __Work/s__: 
-  * On Termux paste this command and press **ENTER**: `lscpu`
-  * The line with _CPU(s):  x_ shows the number of logical cores you have, then replace the `-p` by changing the number of processes
+  * MinAXNT start message show the CPU specs
+  * Get the physical or logical number of cores from the start message then replace the `-p` param value with the number of processes printed
