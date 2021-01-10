@@ -6,7 +6,7 @@ Follow the steps bellow to start mining !
 
 This video show you how to install the desktop wallet and create a wallet address: https://www.youtube.com/watch?v=_jpBfK93emM.
 
-The download link of the desktop wallet in on our website: https://axentro.io/ 
+The download link of the desktop wallet is on our website: https://axentro.io/ 
 
 ## Installation
 
