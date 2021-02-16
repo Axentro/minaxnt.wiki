@@ -21,6 +21,6 @@ The download link of the desktop wallet is on our website: https://axentro.io/
 ## Tips
 
 * Stop the miner: press **CTRL** on virtual keyboard and then **c**
-* Increse your __Work/s__: 
+* Increase your __Work/s__: 
   * MinAXNT start message show the CPU specs
   * Get the physical or logical number of cores from the start message then replace the `-p` param value with the number of processes printed
